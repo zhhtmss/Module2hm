@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Module2hm", "Module2hm\Module2hm.csproj", "{C44FBC3D-AEF6-4FF4-9DFD-7E9DB911BC06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C44FBC3D-AEF6-4FF4-9DFD-7E9DB911BC06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C44FBC3D-AEF6-4FF4-9DFD-7E9DB911BC06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C44FBC3D-AEF6-4FF4-9DFD-7E9DB911BC06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C44FBC3D-AEF6-4FF4-9DFD-7E9DB911BC06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6E3A229D-B178-46CC-A8D2-C65611BD319B}
+	EndGlobalSection
+EndGlobal
